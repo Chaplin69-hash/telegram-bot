@@ -1,0 +1,15 @@
+services:
+  - type: worker
+    name: grammy-pro-bot
+    runtime: node
+    buildCommand: npm install
+    startCommand: node src/index.js
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: NODE_ENV
+        value: production

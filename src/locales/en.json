@@ -1,0 +1,15 @@
+{
+  "welcome": "👋 Welcome, {{name}}!",
+  "help_title": "📖 Available Commands",
+  "settings_title": "⚙️ Settings",
+  "language_set": "🌐 Language set to English",
+  "notifications_on": "🔔 Notifications enabled",
+  "notifications_off": "🔕 Notifications disabled",
+  "error_generic": "⚠️ Something went wrong. Please try again later.",
+  "rate_limit": "⏳ Too many requests. Please wait {{seconds}} seconds.",
+  "banned": "⛔ You have been banned from using this bot.",
+  "admin_only": "⛔ This command is for administrators only.",
+  "payment_success": "✅ Payment successful! Welcome to Premium!",
+  "broadcast_started": "📢 Broadcasting...",
+  "broadcast_complete": "📢 Broadcast complete!\n✅ Sent: {{success}}\n❌ Failed: {{failed}}"
+}
